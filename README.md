@@ -24,6 +24,7 @@ Libretro cores built for the NES and SNES Classic (ARMv7 Cortex-A7) for the [Ret
 | PCSX ReARMed | PlayStation | [libretro/pcsx_rearmed](https://github.com/libretro/pcsx_rearmed) | r26-beta | `/bin/pcsx_rearmed`, `/bin/psx` |
 | Mupen64Plus GLES2 | Nintendo 64 | [libretro/mupen64plus-libretro](https://github.com/libretro/mupen64plus-libretro) | 2.5-beta | `/bin/n64`, `/bin/z64`, `/bin/v64` |
 | mGBA | Game Boy Advance, Game Boy, Game Boy Color | [libretro/mgba](https://github.com/libretro/mgba) | 7a12d6d-beta | `/bin/mgba`, `/bin/gba` |
+| Gambatte | Game Boy, Game Boy Color | [libretro/gambatte-libretro](https://github.com/libretro/gambatte-libretro) | b14881d-beta | `/bin/gambatte`, `/bin/gb`, `/bin/gbc` |
 | MAME 2003-Plus | Arcade | [libretro/mame2003-plus-libretro](https://github.com/libretro/mame2003-plus-libretro) | 2a60eda-beta | `/bin/mame2003_plus` |
 | FinalBurn Neo | Arcade | [libretro/FBNeo](https://github.com/libretro/FBNeo) | v1.0.0.03-beta | `/bin/fbneo` |
 
@@ -54,6 +55,7 @@ Only the Famicom Disk System (`.fds`) games, Sega CD, PlayStation and some arcad
 | PicoDrive | `bios_CD_E.bin`, `bios_CD_U.bin`, `bios_CD_J.bin` | for Sega CD | same names as Genesis Plus GX |
 | PCSX ReARMed | `scph5500.bin`, `scph5501.bin`, `scph5502.bin` | recommended | JP, US and EU; without one the core falls back to a software BIOS with lower compatibility |
 | mGBA | `gba_bios.bin`, `gb_bios.bin`, `gbc_bios.bin`, `sgb_bios.bin` | no | the core has a built-in GBA BIOS; the real one (md5 `a860e8c0b6d573d191e4ec7db1b1e4f6`) is used if present |
+| Gambatte | `gb_bios.bin`, `gbc_bios.bin` | no | the real ones (md5 `32fbbd84168d3482956eb3c5051637f5` and `dbfce9db9deaa2567f6a84fde55f9680`) add the boot logo |
 | MAME 2003-Plus | none for most games | | Neo Geo and other boards use BIOS files; unless the romset is full non-merged, they must be inside the ROM folder |
 | FinalBurn Neo | `neogeo.zip` | for Neo Geo | goes in `/etc/libretro/system/fbneo`, like `neocdz.zip`, `pgm.zip` and `skns.zip` for their boards |
 
